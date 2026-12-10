@@ -2,11 +2,11 @@
 
 <img src="./assets/mj-banner.svg" width="100%" alt="MJ — Mayank Jaglan | AI, Systems, Security and Experimental Computing" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3200&pause=900&color=67E8F9&center=true&vCenter=true&width=760&lines=AI+%26+systems+builder%3BSecurity+%26+privacy-minded+engineering%3BResearch+ideas+into+working+prototypes" alt="AI and systems builder • Security and privacy-minded engineering • Research ideas into working prototypes" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3200&pause=900&color=00E5FF&center=true&vCenter=true&width=760&lines=AI+%26+systems+builder%3BSecurity+%26+privacy-minded+engineering%3BResearch+ideas+into+working+prototypes" alt="AI and systems builder • Security and privacy-minded engineering • Research ideas into working prototypes" />
 
-[![GitHub followers](https://img.shields.io/github/followers/mayank5-cmd?style=flat-square&logo=github&label=FOLLOWERS&color=0e7490)](https://github.com/mayank5-cmd?tab=followers)
-![Profile views](https://komarev.com/ghpvc/?username=mayank5-cmd&style=flat-square&color=0e7490&label=PROFILE+VIEWS)
-[![Repositories](https://img.shields.io/badge/Explore-My_Repositories-7c3aed?style=flat-square&logo=github)](https://github.com/mayank5-cmd?tab=repositories)
+[![GitHub followers](https://img.shields.io/github/followers/mayank5-cmd?style=flat-square&logo=github&label=FOLLOWERS&color=075985)](https://github.com/mayank5-cmd?tab=followers)
+![Profile views](https://komarev.com/ghpvc/?username=mayank5-cmd&style=flat-square&color=075985&label=PROFILE+VIEWS)
+[![Repositories](https://img.shields.io/badge/Explore-My_Repositories-5B21B6?style=flat-square&logo=github)](https://github.com/mayank5-cmd?tab=repositories)
 
 </div>
 
@@ -110,10 +110,10 @@ These are ongoing explorations, not claims of finished products.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=mayank5-cmd&show_icons=true&hide_border=true&bg_color=0B1220&title_color=67E8F9&icon_color=A78BFA&text_color=C7D2FE&rank_icon=github" alt="MJ's GitHub statistics" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mayank5-cmd&layout=compact&hide_border=true&bg_color=0B1220&title_color=67E8F9&text_color=C7D2FE" alt="Most used languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=mayank5-cmd&show_icons=true&hide_border=true&bg_color=08111F&title_color=00E5FF&icon_color=C084FC&text_color=FFFFFF&rank_icon=github" alt="MJ's GitHub statistics" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mayank5-cmd&layout=compact&hide_border=true&bg_color=08111F&title_color=00E5FF&text_color=FFFFFF" alt="Most used languages" />
 
-<img src="https://streak-stats.demolab.com?user=mayank5-cmd&hide_border=true&background=0B1220&ring=67E8F9&fire=A78BFA&currStreakLabel=C7D2FE&sideLabels=C7D2FE&dates=94A3B8" alt="GitHub contribution streak" />
+<img src="https://streak-stats.demolab.com?user=mayank5-cmd&hide_border=true&background=08111F&ring=00E5FF&fire=FF9D00&currStreakLabel=00E5FF&currStreakNum=FFFFFF&sideLabels=FFFFFF&sideNums=FFFFFF&dates=CBD5E1" alt="GitHub contribution streak" />
 
 </div>
 
