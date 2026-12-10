@@ -1,87 +1,135 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=180&section=header&text=Mayank%20Jaglan&fontSize=48&fontAlignY=35&desc=aka%20Heaven%20Hearth%20%7C%20Security%20%26%20Software&descAlignY=55" />
+<img src="./assets/mj-banner.svg" width="100%" alt="MJ — Mayank Jaglan | AI, Systems, Security and Experimental Computing" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F7A5&center=true&vCenter=true&width=650&lines=B.Tech+CSE+%40+IIMT+University+Meerut+%F0%9F%8E%93;Security+Researcher+%26+Bug+Bounty+Hunter+%F0%9F%90%9B;Web3+%26+Kaia+Explorer+%E2%9B%93%EF%B8%8F;Building+privacy-first+%26+AI+tools+%F0%9F%9B%A0%EF%B8%8F" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3200&pause=900&color=67E8F9&center=true&vCenter=true&width=760&lines=AI+%26+systems+builder%3BSecurity+%26+privacy-minded+engineering%3BResearch+ideas+into+working+prototypes" alt="AI and systems builder • Security and privacy-minded engineering • Research ideas into working prototypes" />
 
-![Profile Views](https://komarev.com/ghpvc/?username=mayank5-cmd&color=00f7a5&style=for-the-badge&label=PROFILE+VIEWS)
-![Followers](https://img.shields.io/github/followers/mayank5-cmd?style=for-the-badge&color=00f7a5&logo=github)
+[![GitHub followers](https://img.shields.io/github/followers/mayank5-cmd?style=flat-square&logo=github&label=FOLLOWERS&color=0e7490)](https://github.com/mayank5-cmd?tab=followers)
+![Profile views](https://komarev.com/ghpvc/?username=mayank5-cmd&style=flat-square&color=0e7490&label=PROFILE+VIEWS)
+[![Repositories](https://img.shields.io/badge/Explore-My_Repositories-7c3aed?style=flat-square&logo=github)](https://github.com/mayank5-cmd?tab=repositories)
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## The person behind the commits
 
-```js
-const mayank = {
-  name: "Mayank Jaglan",
-  education: "B.Tech CSE, IIMT University, Meerut",
-  focus: ["Privacy-first Software", "Edge AI","New Technologies"],
-  currentlyBuilding: ["Security tools", "Local-first apps", "AI dev tools"],
-  funFact: "I break things so they can be built stronger 🛡️"
-};
-```
+Hey, I'm **MJ — Mayank Jaglan**, a Computer Science student at **IIMT University, Meerut**, and an independent builder.
 
-- 🔐 Independent security researcher and bug bounty hunter
-- ⛓️ Exploring the security side of the Kaia blockchain
-- 🧠 Building AI and privacy-focused developer tools
-- ✍️ Writing tech explainers on my blog, **Atom to Bit**
+I like working where software meets intelligent systems, security, privacy and low-level engineering. My approach is hands-on: understand the fundamentals, design the architecture, build a prototype, test what actually works, and iterate.
 
-## 🚀 Featured Projects
+I’m not trying to stay inside one box. I’m exploring how different areas of computing can come together to solve meaningful problems.
 
-| Project | Description | Tech |
-|---------|-------------|------|
-| [**CommitStory**](https://github.com/mayank5-cmd/CommitStory) | AI-powered DevTool that turns Git diffs into Mermaid.js architecture flowcharts and plain-language release notes. Web UI, CLI and GitHub Actions PR comments. | ![HTML](https://img.shields.io/badge/-HTML-E34F26?logo=html5&logoColor=white) |
-| [**zk-VaultSync**](https://github.com/mayank5-cmd/zk-VaultSync) | Zero-knowledge, local-first peer-to-peer file sync. No cloud servers required. | ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white) |
-| [**Edge AI Anomaly Detection**](https://github.com/mayank5-cmd/Edge_AI_Anomaly_Detection_system) | On-device predictive maintenance for smart home appliances, without relying on the cloud. | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) |
-| [**renewals**](https://github.com/mayank5-cmd/renewals) | Subscription and renewal tracker for India: OTT, UPI mandates, domains, hosting, SaaS. Monthly burn, cancel-by dates, email and Telegram reminders. | ![Python](https://img.shields.io/badge/-Flask-000000?logo=flask&logoColor=white) |
+## What I work on
 
-## 🧰 Tech Stack
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>01 / Intelligent systems</h3>
+      <p>Local-first AI, agent architectures, automation, edge intelligence and practical ML experiments.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>02 / Security & privacy</h3>
+      <p>Security research, privacy-aware software, encrypted communication, and safer-by-design tooling.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>03 / Systems & embedded</h3>
+      <p>Linux, Android internals, device trees, ESP32 projects, robotics and hardware-software integration.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>04 / Experimental computing</h3>
+      <p>Quantum-inspired models, distributed systems, networking simulations and new approaches to handling data.</p>
+    </td>
+  </tr>
+</table>
+
+## Selected work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>↗ <a href="https://github.com/mayank5-cmd/CommitStory">CommitStory</a></h3>
+      <p>Turns code diffs into human-readable release notes and visual architecture maps. Includes a CLI, web interface and automated GitHub pull-request workflow.</p>
+      <sub>JavaScript · Gemini AI · Mermaid · GitHub Actions</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>↗ <a href="https://github.com/mayank5-cmd/zk-VaultSync">zk-VaultSync</a></h3>
+      <p>An early local-first file-sync MVP focused on authenticated device pairing, encrypted LAN transfers, conflict preservation and owner recovery.</p>
+      <sub>Node.js · Electron · SQLite · Cryptography</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>↗ <a href="https://github.com/mayank5-cmd/renewals">Renewals</a></h3>
+      <p>A self-hosted subscription and renewal tracker built for India. Tracks monthly spend, cancellation deadlines and timely reminders.</p>
+      <sub>Python · Flask · MySQL · JavaScript</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>↗ <a href="https://github.com/mayank5-cmd/qnet">QNet</a></h3>
+      <p>An experimental quantum-networking simulator exploring quantum-state behaviour, network topologies, routing, security and hybrid communication.</p>
+      <sub>Python · Quantum concepts · Networking · Simulation</sub>
+    </td>
+  </tr>
+</table>
+
+## Current workbench
+
+A few directions I'm actively learning through or developing:
+
+- **SmartBalance X** — an ESP32-based self-balancing robotics prototype combining inertial sensing, motor control and embedded systems.
+- **DataWeave QICE** — research into chunked data representations, efficient transfer and quantum-inspired compression concepts.
+- **Local AI & memory systems** — experimenting with offline models, agent workflows and durable, searchable memory.
+- **Android platform development** — exploring device trees, recovery builds and the Android software stack.
+
+These are ongoing explorations, not claims of finished products.
+
+## Tools I reach for
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-111827?style=flat-square&logo=flask&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111827)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=111827)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 </div>
 
-## 📊 GitHub Stats
+## GitHub activity
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=mayank5-cmd&show_icons=true&theme=tokyonight&hide_border=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mayank5-cmd&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=mayank5-cmd&show_icons=true&hide_border=true&bg_color=0B1220&title_color=67E8F9&icon_color=A78BFA&text_color=C7D2FE&rank_icon=github" alt="MJ's GitHub statistics" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mayank5-cmd&layout=compact&hide_border=true&bg_color=0B1220&title_color=67E8F9&text_color=C7D2FE" alt="Most used languages" />
 
-<img src="https://streak-stats.demolab.com?user=mayank5-cmd&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=mayank5-cmd&hide_border=true&background=0B1220&ring=67E8F9&fire=A78BFA&currStreakLabel=C7D2FE&sideLabels=C7D2FE&dates=94A3B8" alt="GitHub contribution streak" />
 
 </div>
 
-## 🏆 Achievements
+## The way I build
+
+> **Ideas are the beginning. Working systems are the proof.**
+
+I value curiosity, clear architecture, security from the start, honest benchmarks and learning in public. I enjoy collaborating on thoughtful open-source projects, developer tools, research prototypes and practical experiments.
 
 <div align="center">
 
-[![Pull Shark](https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png)](https://github.com/mayank5-cmd?tab=achievements&achievement=pull-shark)
-[![YOLO](https://github.githubassets.com/assets/yolo-default-be0bbff04951.png)](https://github.com/mayank5-cmd?tab=achievements&achievement=yolo)
+[![GitHub](https://img.shields.io/badge/Find_me_on-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mayank5-cmd)
+[![Projects](https://img.shields.io/badge/Explore-Projects-0e7490?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mayank5-cmd?tab=repositories)
 
-</div>
+<br/>
 
-## 📫 Connect With Me
-
-<div align="center">
-
-[![Blog](https://img.shields.io/badge/Blog-Atom_to_Bit-FF5722?style=for-the-badge&logo=blogger&logoColor=white)](https://atomtobitz.blogspot.com)
-[![GitHub](https://img.shields.io/badge/GitHub-mayank5--cmd-181717?style=for-the-badge&logo=github)](https://github.com/mayank5-cmd)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/mayank-jaglan)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=100&section=footer" />
+<sub>MJ · Learn deeply. Build deliberately. Keep exploring.</sub>
 
 </div>
