@@ -8,9 +8,9 @@
       <stop offset="1" stop-color="#11132c"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#67e8f9"/>
-      <stop offset=".52" stop-color="#38bdf8"/>
-      <stop offset="1" stop-color="#a78bfa"/>
+      <stop offset="0" stop-color="#00F5FF"/>
+      <stop offset=".52" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#C4B5FD"/>
     </linearGradient>
     <radialGradient id="glowA">
       <stop offset="0" stop-color="#0ea5e9" stop-opacity=".28"/>
@@ -21,8 +21,8 @@
       <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
     </radialGradient>
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#9db8d6" stroke-opacity=".075" stroke-width="1"/>
-      <circle cx="0" cy="0" r="1.5" fill="#9db8d6" fill-opacity=".17"/>
+      <path d="M40 0H0V40" fill="none" stroke="#C8DDF5" stroke-opacity=".075" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1.5" fill="#C8DDF5" fill-opacity=".17"/>
     </pattern>
     <filter id="softGlow" x="-100%" y="-100%" width="300%" height="300%">
       <feGaussianBlur stdDeviation="5" result="blur"/>
@@ -36,15 +36,15 @@
     <circle cx="1350" cy="100" r="460" fill="url(#glowA)"/>
     <circle cx="1110" cy="390" r="390" fill="url(#glowB)"/>
     <path d="M0 355C270 300 450 455 760 360S1240 230 1600 310" fill="none" stroke="url(#accent)" stroke-opacity=".18" stroke-width="2"/>
-    <path d="M0 375C310 315 470 475 790 380S1280 250 1600 330" fill="none" stroke="#67e8f9" stroke-opacity=".1" stroke-width="1"/>
+    <path d="M0 375C310 315 470 475 790 380S1280 250 1600 330" fill="none" stroke="#00F5FF" stroke-opacity=".1" stroke-width="1"/>
     <g opacity=".78" transform="translate(1220 215)">
       <circle r="142" fill="none" stroke="url(#accent)" stroke-opacity=".55" stroke-width="1.6"/>
       <circle r="112" fill="none" stroke="#94a3b8" stroke-opacity=".28" stroke-dasharray="4 10" stroke-width="1.5"/>
       <circle r="76" fill="none" stroke="url(#accent)" stroke-opacity=".5" stroke-width="1.4"/>
       <path d="M-170 0H170M0-170V170M-120-120L120 120M-120 120L120-120" stroke="#9fb8d8" stroke-opacity=".16"/>
       <path d="M-105-65L-20-115L72-72L105 28L35 105L-70 78Z" fill="none" stroke="url(#accent)" stroke-opacity=".85" stroke-width="2"/>
-      <path d="M-20-115L35 105M-105-65L105 28M72-72L-70 78" stroke="#67e8f9" stroke-opacity=".38" stroke-width="1.2"/>
-      <g fill="#67e8f9" filter="url(#softGlow)">
+      <path d="M-20-115L35 105M-105-65L105 28M72-72L-70 78" stroke="#00F5FF" stroke-opacity=".38" stroke-width="1.2"/>
+      <g fill="#00F5FF" filter="url(#softGlow)">
         <circle cx="-105" cy="-65" r="5"/><circle cx="-20" cy="-115" r="5"/>
         <circle cx="72" cy="-72" r="5"/><circle cx="105" cy="28" r="5"/>
         <circle cx="35" cy="105" r="5"/><circle cx="-70" cy="78" r="5"/>
@@ -55,17 +55,17 @@
       <path d="M1040 64h90l24 24h75" stroke-width="1.5"/>
       <path d="M1090 345h-70l-24 24h-80" stroke-width="1.5"/>
       <path d="M1440 140h70l24-24h68" stroke-width="1.5"/>
-      <circle cx="1229" cy="88" r="4" fill="#67e8f9" stroke="none"/>
-      <circle cx="916" cy="369" r="4" fill="#a78bfa" stroke="none"/>
-      <circle cx="1602" cy="116" r="4" fill="#67e8f9" stroke="none"/>
+      <circle cx="1229" cy="88" r="4" fill="#00F5FF" stroke="none"/>
+      <circle cx="916" cy="369" r="4" fill="#C4B5FD" stroke="none"/>
+      <circle cx="1602" cy="116" r="4" fill="#00F5FF" stroke="none"/>
     </g>
     <g font-family="Inter,Segoe UI,Arial,sans-serif">
-      <text x="104" y="105" fill="#8da7c8" font-size="15" font-weight="600" letter-spacing="5">INDEPENDENT BUILDER  /  INDIA</text>
+      <text x="104" y="105" fill="#E2E8F0" font-size="15" font-weight="600" letter-spacing="5">INDEPENDENT BUILDER  /  INDIA</text>
       <text x="96" y="245" fill="url(#accent)" font-size="142" font-weight="800" letter-spacing="-9">MJ</text>
       <rect x="101" y="274" width="92" height="5" rx="2.5" fill="url(#accent)"/>
       <text x="101" y="322" fill="#f1f5f9" font-size="28" font-weight="700" letter-spacing="4">MAYANK JAGLAN</text>
-      <text x="102" y="365" fill="#9fb2cc" font-size="16" font-weight="500" letter-spacing="3">AI  ·  SYSTEMS  ·  SECURITY  ·  EXPERIMENTAL COMPUTING</text>
-      <text x="1490" y="395" fill="#7186a5" font-size="11" letter-spacing="3" text-anchor="end">IDEAS → SYSTEMS → IMPACT</text>
+      <text x="102" y="365" fill="#E2E8F0" font-size="16" font-weight="500" letter-spacing="3">AI  ·  SYSTEMS  ·  SECURITY  ·  EXPERIMENTAL COMPUTING</text>
+      <text x="1490" y="395" fill="#CBD5E1" font-size="11" letter-spacing="3" text-anchor="end">IDEAS → SYSTEMS → IMPACT</text>
     </g>
     <rect x="1" y="1" width="1598" height="428" rx="25" fill="none" stroke="#8eb4d8" stroke-opacity=".2"/>
   </g>
